@@ -46,5 +46,5 @@ int main()
     while(red < N && dayanimlar[red]<380){
         red++;
     }
-    printf("\nReddedilen numune sayisi: %d", i);
+    printf("\nReddedilen numune sayisi: %d", red);
 }
